@@ -8,8 +8,9 @@
     }
   ],
   "main": "index.js",
-  "vendetta": {
-    "icon": "ic_image"
+  "version": "1.0.0",
+  "distra": {
+    "spec": 1
   },
-  "hash": "a036c2bffaae9a58bdaeae04d61dddc00c1aeb262b5c2635fc0c731d3ae4a8cc"
+  "hash": "df518c964eb9c2b2acc12d4d1b5e527fcbca59370b10c2d73e8865bca69317c5"
 }
