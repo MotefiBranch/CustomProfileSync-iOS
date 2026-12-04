@@ -1,0 +1,15 @@
+{
+  "name": "CustomProfileSync",
+  "description": "Syncs custom GIF avatars and banners across Desktop (Vencord) and iOS via a private GitHub repo with offline caching.",
+  "authors": [
+    {
+      "name": "CustomProfileSync",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_image"
+  },
+  "hash": "ca7c97df1fb3f55c68d7853d5115dd462c75613dbd18c193edccdec111fe0711"
+}
